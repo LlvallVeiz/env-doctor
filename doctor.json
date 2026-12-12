@@ -1,0 +1,72 @@
+{
+    "disk": {
+        "min_free_gb": 1,
+        "path": "."
+    },
+    "env": [
+        {
+            "name": "HOME",
+            "required": true
+        },
+        {
+            "name": "PATH",
+            "required": true
+        },
+        {
+            "level": "warn",
+            "name": "EDITOR",
+            "required": false
+        },
+        {
+            "level": "warn",
+            "name": "JAVA_HOME",
+            "pattern": "^/",
+            "required": false
+        }
+    ],
+    "path_checks": true,
+    "paths": [
+        "."
+    ],
+    "ports": [
+        {
+            "expect": "free",
+            "level": "warn",
+            "port": 8000
+        },
+        {
+            "expect": "free",
+            "level": "warn",
+            "port": 3000
+        }
+    ],
+    "tools": [
+        {
+            "min": "3.10",
+            "name": "python3"
+        },
+        {
+            "min": "2.30",
+            "name": "git"
+        },
+        {
+            "min": "18",
+            "name": "node",
+            "required": false
+        },
+        {
+            "min": "1.21",
+            "name": "go",
+            "required": false
+        },
+        {
+            "name": "rustc",
+            "required": false
+        },
+        {
+            "min": "17",
+            "name": "java",
+            "required": false
+        }
+    ]
+}
